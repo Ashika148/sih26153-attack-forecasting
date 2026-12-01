@@ -4,8 +4,8 @@ import pandas as pd
 
 IN = r"D:\sih26153-attack-forecasting\data\processed"
 OUT = r"D:\sih26153-attack-forecasting\data\processed\windows.parquet"
-WIN = "30s"
-MIN_ATTACK_FLOWS = 5
+WIN = "1min"
+MIN_ATTACK_FLOWS = 3
 
 SUM_COLS = ["SYN Flag Count", "ACK Flag Count", "FIN Flag Count",
             "RST Flag Count", "PSH Flag Count", "URG Flag Count"]

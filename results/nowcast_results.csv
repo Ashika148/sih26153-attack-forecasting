@@ -1,0 +1,5 @@
+test_day,attack_windows,prevalence,PR_AUC,ROC_AUC
+Fri 07-Jul,167,0.345,0.493,0.55
+Thu 06-Jul,69,0.142,0.14,0.516
+Tue 04-Jul,125,0.256,0.321,0.607
+Wed 05-Jul,71,0.139,0.478,0.558
