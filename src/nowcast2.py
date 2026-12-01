@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import average_precision_score, roc_auc_score
 
-PATH = r"D:\sih26153-attack-forecasting\data\processed\windows1min.parquet"
+PATH = r"D:\sih26153-attack-forecasting\data\processed\windows1min_v2.parquet"
 W = pd.read_parquet(PATH).sort_values("window_start").reset_index(drop=True)
 
 META = ["window_start", "stage", "file", "day", "n_attack"]
