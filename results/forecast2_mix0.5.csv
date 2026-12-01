@@ -1,0 +1,9 @@
+task,model,acc_all,acc_on_changes,acc
+B_stage_at_tK,Persistence,0.69,0.0,
+B_stage_at_tK,LogReg features only,0.721,0.238,
+B_stage_at_tK,LogReg features+stage history,0.731,0.215,
+B_stage_at_tK,RandForest features+stage history,0.744,0.217,
+C_next_given_change,Kill-chain rule (reference),,,0.879
+C_next_given_change,LogReg features only,,,0.763
+C_next_given_change,LogReg features+stage history,,,0.863
+C_next_given_change,RandForest features+stage history,,,0.878
