@@ -1,0 +1,10 @@
+split,test,attacks,prevalence,PR_AUC,ROC_AUC
+leave-day-out,Fri 07-Jul,697,0.0198,0.223,0.733
+leave-day-out,Thu 06-Jul,96,0.0026,0.423,0.969
+leave-day-out,Tue 04-Jul,127,0.0033,0.276,0.996
+leave-day-out,Wed 05-Jul,86,0.0022,0.085,0.945
+blocked-in-day,block 0,178,0.0046,0.68,0.985
+blocked-in-day,block 1,407,0.0104,0.418,0.942
+blocked-in-day,block 2,274,0.007,0.39,0.974
+blocked-in-day,block 3,112,0.0029,0.164,0.975
+blocked-in-day,block 4,35,0.0009,0.151,0.983
