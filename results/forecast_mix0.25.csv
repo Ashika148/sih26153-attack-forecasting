@@ -1,0 +1,6 @@
+task,model,base_rate,PR_AUC,ROC_AUC,acc_all,acc_on_changes
+A_onset,LogReg,0.025,0.179,0.615,,
+A_onset,RandForest,0.025,0.226,0.613,,
+B_next_stage,Persistence,,,,0.69,0.0
+B_next_stage,LogReg features only,,,,0.692,0.18
+B_next_stage,LogReg features+stage history,,,,0.705,0.146

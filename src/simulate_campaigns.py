@@ -1,13 +1,14 @@
+import sys
 import numpy as np
 import pandas as pd
 
 IN = r"D:\sih26153-attack-forecasting\data\processed\src_windows.parquet"
-OUT = r"D:\sih26153-attack-forecasting\data\processed\sim_campaigns.parquet"
 SEED = 42
 N_CAMPAIGNS = 300
 T = 240                 # minutes per host
 PRECURSOR_MIN = 3       # minutes before a stage change that can show the next stage
-PRECURSOR_MIX = 0.25    # chance such a minute shows next-stage traffic (set 0 for none)
+PRECURSOR_MIX = float(sys.argv[1]) if len(sys.argv) > 1 else 0.25   # 0 = no precursor
+OUT = rf"D:\sih26153-attack-forecasting\data\processed\sim_campaigns_mix{PRECURSOR_MIX}.parquet"
 rng = np.random.default_rng(SEED)
 
 FEATS = ["n_flows", "n_dst", "n_dport", "frac_one_pkt", "frac_short", "frac_syn",
@@ -69,6 +70,8 @@ for c in range(N_CAMPAIGNS):
 D = pd.DataFrame(rows)
 D.to_parquet(OUT, index=False)
 
+print("PRECURSOR_MIX:", PRECURSOR_MIX)
+print("Saved to:", OUT)
 print("Rows:", len(D), " Campaigns:", N_CAMPAIGNS)
 print()
 print("Rows per stage:")
