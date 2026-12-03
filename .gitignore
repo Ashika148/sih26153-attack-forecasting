@@ -1,3 +1,9 @@
 venv/
 data/raw/
 data/processed/
+
+__pycache__/
+*.pyc
+app/*.bak*
+patch_*.py
+main_app_send.txt
